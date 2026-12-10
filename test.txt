@@ -3,3 +3,7 @@ This is my first GitHub commit.
 testing webhook connection again
 My second GitHub commit
 Testing n8n webhook
+My second commit
+
+Testing GitHub webhook notification.
+This commit is made for my team.
